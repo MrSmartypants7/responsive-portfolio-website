@@ -1,0 +1,24 @@
+.certifications {
+    text-align: center;
+    padding: 4rem 0;
+}
+
+.certifications__container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.certifications .button {
+    font-size: var(--normal-font-size);
+    padding: 1rem 2rem;
+    background-color: var(--first-color);
+    color: var(--white-color);
+    border-radius: 5px;
+    font-weight: var(--font-medium);
+    transition: background-color 0.3s ease-in-out;
+}
+
+.certifications .button:hover {
+    background-color: var(--black-color);
+}
